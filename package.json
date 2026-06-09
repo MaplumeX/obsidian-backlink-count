@@ -1,6 +1,6 @@
 {
 	"name": "obsidian-backlink-count",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "An Obsidian plugin that shows backlink counts in the file explorer.",
 	"main": "main.js",
 	"type": "module",

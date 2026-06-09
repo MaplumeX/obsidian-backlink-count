@@ -1,7 +1,7 @@
 {
 	"id": "backlink-count",
 	"name": "Backlink Count",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"minAppVersion": "1.0.0",
 	"description": "Shows backlink counts next to notes in the file explorer.",
 	"author": "Maplume",
